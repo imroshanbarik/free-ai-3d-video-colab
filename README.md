@@ -4,8 +4,11 @@
 
 Generate **photoreal & 3D Pixar-style AI videos** of **humans, birds, trees, places, and Odia kids’ learning scenes** — with **natural human voice (English & Odia)** — **100% free** on Google Colab’s **NVIDIA T4 (16 GB VRAM)** GPU.
 
-## One-Click Launch
+## One-Click Launch & Guide Video
 - **[Open Notebook Directly in Google Colab](https://colab.research.google.com/github/imroshanbarik/free-ai-3d-video-colab/blob/main/Free_AI_3D_Video_Studio_T4.ipynb)**
+- **[Download 1080p Guide Video: How to Validate & Go Live (MP4)](https://github.com/imroshanbarik/free-ai-3d-video-colab/raw/main/guide_validate_and_go_live_1080p.mp4)**
+
+![Guide Video Preview](guide_poster.jpg)
 
 ## What’s Inside
 | Cell | Tool / Model | License | Purpose |

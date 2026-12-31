@@ -1,0 +1,5 @@
+guide/clips/
+guide/audio/final_guide_mix.wav
+guide/audio/*.wav
+__pycache__/
+*.pyc
